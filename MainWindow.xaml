@@ -1,0 +1,130 @@
+﻿<Window
+    x:Class="DBConnect.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:DBConnect"
+    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="MainWindow"
+    Width="1200"
+    Height="750"
+    MinWidth="500"
+    MinHeight="500"
+    Padding="0"
+    Style="{StaticResource MaterialDesignWindow}"
+    WindowStyle="None"
+    mc:Ignorable="d">
+    <WindowChrome.WindowChrome>
+        <WindowChrome
+            CaptionHeight="0"
+            CornerRadius="0"
+            GlassFrameThickness="0"
+            ResizeBorderThickness="6"
+            UseAeroCaptionButtons="False" />
+    </WindowChrome.WindowChrome>
+    <DockPanel>
+        <Border
+            Height="48"
+            BorderBrush="DarkGray"
+            BorderThickness="0,0,0,1"
+            DockPanel.Dock="Top"
+            MouseDown="Bdr_MouseDown">
+            <Grid Background="{DynamicResource MaterialDesignShadowBrush}">
+                <ListBox
+                    Width="240"
+                    Height="48"
+                    HorizontalAlignment="Right">
+                    
+                    <ListBox.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <StackPanel Orientation="Horizontal" />
+                        </ItemsPanelTemplate>
+                    </ListBox.ItemsPanel>
+
+                    <ListBoxItem Width="48" Focusable="False">
+                        <materialDesign:PackIcon
+                            Width="48"
+                            Height="20"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Kind="DotsHorizontal" />
+                    </ListBoxItem>
+                    <ListBoxItem Width="48" Focusable="False">
+                        <materialDesign:PackIcon
+                            Width="48"
+                            Height="32"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Kind="AccountCircle" />
+                    </ListBoxItem>
+                    <ListBoxItem Width="48" MouseUp="Minimize_MouseUp" Focusable="False">
+                        <materialDesign:PackIcon
+                            Width="48"
+                            Height="20"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Kind="Minimize" />
+                    </ListBoxItem>
+                    <ListBoxItem Width="48" MouseUp="Maximize_MouseUp" Focusable="False">
+                        <materialDesign:PackIcon
+                            Name="MaximizeIcon"
+                            Width="48"
+                            Height="20"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Kind="WindowMaximize" />
+                    </ListBoxItem>
+                    <ListBoxItem Width="48" MouseUp="Close_MouseUp" Focusable="False">
+                        <materialDesign:PackIcon
+                            Width="48"
+                            Height="20"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center"
+                            Kind="Close" />
+                    </ListBoxItem>
+                </ListBox>
+            </Grid>
+        </Border>
+
+        <Grid Width="70" Background="{DynamicResource MaterialDesignShadowBrush}">
+            <ListBox
+                Grid.Row="1"
+                VerticalAlignment="Top"
+                SelectedIndex="0">
+                <ListBoxItem Width="70">
+                    <ListBoxItem.Style>
+                        <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
+                            <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
+                            <Setter Property="materialDesign:NavigationRailAssist.SelectedIcon" Value="Account" />
+                            <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="AccountOutline" />
+                        </Style>
+                    </ListBoxItem.Style>
+                    <TextBlock Text="text 1" />
+                </ListBoxItem>
+                <ListBoxItem Width="70">
+                    <ListBoxItem.Style>
+                        <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
+                            <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
+                            <Setter Property="materialDesign:NavigationRailAssist.SelectedIcon" Value="CalendarMonth" />
+                            <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="CalendarMonthOutline" />
+                        </Style>
+                    </ListBoxItem.Style>
+                    <TextBlock Text="text 2" />
+                </ListBoxItem>
+                <ListBoxItem Width="70">
+                    <ListBoxItem.Style>
+                        <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
+                            <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
+                            <Setter Property="materialDesign:NavigationRailAssist.SelectedIcon" Value="ContentSave" />
+                            <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="ContentSaveOutline" />
+                        </Style>
+                    </ListBoxItem.Style>
+                    <TextBlock Text="text 3" />
+                </ListBoxItem>
+            </ListBox>
+        </Grid>
+
+        <Button Click="Btn_Connect" Content="Connect" />
+    </DockPanel>
+</Window>
