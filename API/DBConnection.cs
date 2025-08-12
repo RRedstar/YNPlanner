@@ -1,9 +1,11 @@
 ﻿
+using DBConnect.Controller;
+using DBConnect.View.Cards;
+using MongoDB.Bson;
+using MongoDB.Driver;
 using System.Diagnostics;
 using System.Threading.Tasks;
 using System.Windows;
-using MongoDB.Bson;
-using MongoDB.Driver;
 
 namespace DBConnect.API
 {
@@ -76,10 +78,20 @@ namespace DBConnect.API
             }
         }
 
-        private static void HandleEmployeInsert(BsonDocument fullDocument)
+        private static void HandleEmployeInsert(BsonDocument doc)
         {
             Debug.WriteLine("Insert reçu:");
-            Debug.WriteLine(fullDocument.ToJson());
+            Debug.WriteLine(doc.ToJson());
+
+            EmployeCard newCard = new EmployeCard(
+                        doc["name"].ToString() ?? "-",
+                        doc["age"].ToInt32(),
+                        doc["email"].ToString() ?? "-"
+                        );
+
+            var page = MainController.accountPage;
+
+            page.EmployeListView.Children.Add(newCard);
         }
     }
 }

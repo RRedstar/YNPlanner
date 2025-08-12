@@ -29,8 +29,12 @@ namespace DBConnect.View.Pages
         {
             InitializeComponent();
             DataContext = this;
+            
             // Récup la liste des employers
             ShowEmployeAsync();
+
+            // Ecouter la base de données
+            DBConnection.StartListning();
         }
 
         private async Task ShowEmployeAsync()
@@ -48,7 +52,6 @@ namespace DBConnect.View.Pages
                         );
 
                     EmployeListView.Children.Add(newCard);
-                    Debug.WriteLine(doc.ToJson());
                 }
             }
         }
