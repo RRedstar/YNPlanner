@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace DBConnect.Class
 {
-    class Personnel
+    class Employe
     {
         string Name;
         string FirstName;

@@ -24,6 +24,9 @@
             UseAeroCaptionButtons="False" />
     </WindowChrome.WindowChrome>
     <DockPanel>
+
+        <!--  HEADER  -->
+
         <Border
             Height="48"
             BorderBrush="DarkGray"
@@ -35,7 +38,7 @@
                     Width="240"
                     Height="48"
                     HorizontalAlignment="Right">
-                    
+
                     <ListBox.ItemsPanel>
                         <ItemsPanelTemplate>
                             <StackPanel Orientation="Horizontal" />
@@ -50,7 +53,10 @@
                             VerticalAlignment="Center"
                             Kind="DotsHorizontal" />
                     </ListBoxItem>
-                    <ListBoxItem Width="48" Focusable="False">
+                    <ListBoxItem
+                        Width="48"
+                        Focusable="False"
+                        MouseUp="Btn_Connect">
                         <materialDesign:PackIcon
                             Width="48"
                             Height="32"
@@ -58,7 +64,10 @@
                             VerticalAlignment="Center"
                             Kind="AccountCircle" />
                     </ListBoxItem>
-                    <ListBoxItem Width="48" MouseUp="Minimize_MouseUp" Focusable="False">
+                    <ListBoxItem
+                        Width="48"
+                        Focusable="False"
+                        MouseUp="Minimize_MouseUp">
                         <materialDesign:PackIcon
                             Width="48"
                             Height="20"
@@ -66,7 +75,10 @@
                             VerticalAlignment="Center"
                             Kind="Minimize" />
                     </ListBoxItem>
-                    <ListBoxItem Width="48" MouseUp="Maximize_MouseUp" Focusable="False">
+                    <ListBoxItem
+                        Width="48"
+                        Focusable="False"
+                        MouseUp="Maximize_MouseUp">
                         <materialDesign:PackIcon
                             Name="MaximizeIcon"
                             Width="48"
@@ -75,7 +87,10 @@
                             VerticalAlignment="Center"
                             Kind="WindowMaximize" />
                     </ListBoxItem>
-                    <ListBoxItem Width="48" MouseUp="Close_MouseUp" Focusable="False">
+                    <ListBoxItem
+                        Width="48"
+                        Focusable="False"
+                        MouseUp="Close_MouseUp">
                         <materialDesign:PackIcon
                             Width="48"
                             Height="20"
@@ -87,12 +102,17 @@
             </Grid>
         </Border>
 
-        <Grid Width="70" Background="{DynamicResource MaterialDesignShadowBrush}">
+        <!--  BARRE DE NAVIGATION  -->
+
+        <Grid
+            Width="70"
+            Background="{DynamicResource MaterialDesignShadowBrush}"
+            DockPanel.Dock="Left">
             <ListBox
                 Grid.Row="1"
                 VerticalAlignment="Top"
                 SelectedIndex="0">
-                <ListBoxItem Width="70">
+                <ListBoxItem Width="70" MouseUp="Employe_MouseUp">
                     <ListBoxItem.Style>
                         <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
                             <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
@@ -100,9 +120,9 @@
                             <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="AccountOutline" />
                         </Style>
                     </ListBoxItem.Style>
-                    <TextBlock Text="text 1" />
+                    <TextBlock Text="Employés" />
                 </ListBoxItem>
-                <ListBoxItem Width="70">
+                <ListBoxItem Width="70" MouseUp="Planning_MouseUp">
                     <ListBoxItem.Style>
                         <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
                             <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
@@ -110,9 +130,9 @@
                             <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="CalendarMonthOutline" />
                         </Style>
                     </ListBoxItem.Style>
-                    <TextBlock Text="text 2" />
+                    <TextBlock Text="Planning" />
                 </ListBoxItem>
-                <ListBoxItem Width="70">
+                <ListBoxItem Width="70" MouseUp="SaveLocal_MouseUp">
                     <ListBoxItem.Style>
                         <Style BasedOn="{StaticResource MaterialDesign3.NavigationRailPrimaryListBoxItem}" TargetType="ListBoxItem">
                             <Setter Property="materialDesign:NavigationRailAssist.IconSize" Value="24" />
@@ -120,11 +140,14 @@
                             <Setter Property="materialDesign:NavigationRailAssist.UnselectedIcon" Value="ContentSaveOutline" />
                         </Style>
                     </ListBoxItem.Style>
-                    <TextBlock Text="text 3" />
+                    <TextBlock Text="Sauvegarder" />
                 </ListBoxItem>
             </ListBox>
         </Grid>
 
-        <Button Click="Btn_Connect" Content="Connect" />
+        <!--  CONTENU  -->
+
+        <Frame x:Name="PagePresenter" />
+
     </DockPanel>
 </Window>

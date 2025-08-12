@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-D:\01_Projets\2025\Formation C#\DBConnect\obj\Debug\net8.0-windows\
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\
 DBConnect
 none
 false
 TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
-D:\01_Projets\2025\Formation C#\DBConnect\App.xaml
-11407045341
+E:\Projects\YNPlanner\App.xaml
+5-1845208943
 
-8834346237
-208-259289134
-MainWindow.xaml;
+121527597088
+208-1952974900
+MainWindow.xaml;Themes\Generic.xaml;View\Cards\EmployeCard.xaml;View\Pages\AccountPage.xaml;View\Pages\PlanningPage.xaml;
 
-False
+True
 

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DBConnect")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01cb91cdb30cc4581030630195c473f75a6878fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("DBConnect")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DBConnect")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

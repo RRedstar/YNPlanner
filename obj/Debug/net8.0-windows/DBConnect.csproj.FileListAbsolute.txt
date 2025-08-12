@@ -31,3 +31,44 @@ D:\01_Projets\2025\Formation C#\DBConnect\bin\Debug\net8.0-windows\MaterialDesig
 D:\01_Projets\2025\Formation C#\DBConnect\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
 D:\01_Projets\2025\Formation C#\DBConnect\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
 D:\01_Projets\2025\Formation C#\DBConnect\obj\Debug\net8.0-windows\App.baml
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DBConnect.exe
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DBConnect.deps.json
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DBConnect.runtimeconfig.json
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DBConnect.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DBConnect.pdb
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\DnsClient.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\MongoDB.Bson.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\MongoDB.Driver.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\SharpCompress.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\Snappier.dll
+E:\Projects\YNPlanner\bin\Debug\net8.0-windows\ZstdSharp.dll
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.csproj.AssemblyReference.cache
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\App.g.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect_MarkupCompile.cache
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect_MarkupCompile.lref
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\App.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\MainWindow.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.g.resources
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.AssemblyInfoInputs.cache
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.AssemblyInfo.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.csproj.CoreCompileInputs.cache
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.sourcelink.json
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.csproj.Up2Date
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.dll
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\refint\DBConnect.dll
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.pdb
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.genruntimeconfig.cache
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\ref\DBConnect.dll
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Pages\AccountPage.g.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Pages\PlanningPage.g.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Pages\AccountPage.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Pages\PlanningPage.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Cards\EmployeCard.g.cs
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Cards\EmployeCard.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\Themes\Generic.baml
