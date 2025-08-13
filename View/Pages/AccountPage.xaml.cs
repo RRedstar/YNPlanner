@@ -1,4 +1,5 @@
 ﻿using DBConnect.API;
+using DBConnect.Class;
 using DBConnect.View.Cards;
 using MongoDB.Bson;
 using MongoDB.Driver;
@@ -34,26 +35,42 @@ namespace DBConnect.View.Pages
             ShowEmployeAsync();
 
             // Ecouter la base de données
-            DBConnection.StartListning();
+            MongoDBService.StartListning();
         }
 
         private async Task ShowEmployeAsync()
         {
-            var collection = DBConnection.EmployCollection;
+            var collection = MongoDBService.EmployCollection;
             var cursor = await collection.FindAsync(new BsonDocument());
             while (await cursor.MoveNextAsync())
             {
                 foreach (var doc in cursor.Current)
                 {
                     EmployeCard newCard = new EmployeCard(
-                        doc["name"].ToString() ?? "-",
-                        doc["age"].ToInt32(),
-                        doc["email"].ToString() ?? "-"
+                        doc.Name.ToString() ?? "-",
+                        doc.Role.ToString() ?? "-",
+                        doc.Email.ToString() ?? "-"
                         );
 
                     EmployeListView.Children.Add(newCard);
                 }
             }
+        }
+
+        private void Enregistrer_Click(object sender, RoutedEventArgs e)
+        {
+            var emp = new Employe()
+            {
+                Name = tb_Nom.Text,
+                FirstName = tb_Prenom.Text,
+                Adress = tb_Adresse.Text,
+                Email = tb_Email.Text,
+                RIB = double.TryParse(tb_Rib.Text, out var rib) ? rib : 0,
+                Role = tb_Role.Text,
+                Tel = tb_Rib.Text
+            };
+
+            CRUD.NewEmploye(emp);
         }
     }
 }

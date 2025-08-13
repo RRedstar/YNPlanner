@@ -24,12 +24,12 @@ namespace DBConnect
     {
         public MainWindow()
         {
-            DBConnection.Connect();
+            var db = new MongoDBService();
+
             InitializeComponent();
             this.StateChanged += MainWindow_StateChanged;
             UpdateMaximizeIcon();
         }
-
         
 
         private void Btn_Connect(object sender, RoutedEventArgs e)
@@ -95,7 +95,7 @@ namespace DBConnect
 
         private void Employe_MouseUp(object sender, MouseButtonEventArgs e)
         {
-            Debug.WriteLine(DBConnection.EmployCollection == null);
+            Debug.WriteLine(MongoDBService.EmployCollection == null);
             MainController.accountPage = MainController.accountPage ?? new AccountPage();
             PagePresenter.Content = MainController.accountPage;
         }

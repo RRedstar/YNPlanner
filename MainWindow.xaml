@@ -147,7 +147,7 @@
 
         <!--  CONTENU  -->
 
-        <Frame x:Name="PagePresenter" />
+        <Frame NavigationUIVisibility="Hidden" x:Name="PagePresenter" />
 
     </DockPanel>
 </Window>

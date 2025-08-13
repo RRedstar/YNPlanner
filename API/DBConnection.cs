@@ -1,4 +1,5 @@
 ﻿
+using DBConnect.Class;
 using DBConnect.Controller;
 using DBConnect.View.Cards;
 using MongoDB.Bson;
@@ -9,21 +10,19 @@ using System.Windows;
 
 namespace DBConnect.API
 {
-    internal class DBConnection
+    internal class MongoDBService
     {
-        public static IMongoCollection<BsonDocument> EmployCollection;
-        private static string connectionUri;
+        public static IMongoCollection<Employe> EmployCollection;
 
-        public static async Task Connect(string user="redstar", string password = "WPA2psk")
+        public MongoDBService()
         {
-
             // Préparer le lien de la connection
-            connectionUri = $"mongodb+srv://{user}:{password}@ynplanner.me086bl.mongodb.net/?retryWrites=true&w=majority&appName=YNPlanner";
-            string hometest = $"mongodb+srv://{user}:{password}@tilyinscrits.puoso.mongodb.net/?retryWrites=true&w=majority&appName=TilyInscrits";
+            string connectionUri = $"mongodb+srv://redstar:WPA2psk@ynplanner.me086bl.mongodb.net/?retryWrites=true&w=majority&appName=YNPlanner";
+            string hometest = $"mongodb+srv://redstar:WPA2psk@tilyinscrits.puoso.mongodb.net/?retryWrites=true&w=majority&appName=TilyInscrits";
 
             // Choisir la version stable de l'API
             var settings = MongoClientSettings.FromConnectionString(hometest);
-            
+
             settings.ServerApi = new ServerApi(ServerApiVersion.V1);
 
             // Créer un nouveau client et se connecter au serveur
@@ -33,33 +32,22 @@ namespace DBConnect.API
             var database = client.GetDatabase("YNPLANNER");
 
             // Cibler une collection
-            EmployCollection = database.GetCollection<BsonDocument>("Employe");
-
-            #region insert test
-            //// Initialiser un document
-            //var document = new BsonDocument
-            //{
-            //    { "name", "Rado" },
-            //    { "age", 25 },
-            //    { "createdAt", DateTime.UtcNow }
-            //};
-
-            //await collection.InsertOneAsync(document);
-            //Debug.WriteLine("Document inséré");
-
-            //// Accéder au document
-            //var documents = await collection.Find(new BsonDocument()).ToListAsync();
-            //foreach (var doc in documents)
-            //{
-            //    Debug.WriteLine(doc.ToString());
-            //}
-            #endregion
-
+            EmployCollection = database.GetCollection<Employe>("Employe");
         }
 
         public static async Task StartListning()
         {
-            var cursor = await EmployCollection.WatchAsync();
+            var pipeline = new EmptyPipelineDefinition<ChangeStreamDocument<Employe>>()
+            .Match(new BsonDocument {
+                { "operationType", new BsonDocument { { "$in", new BsonArray { "insert", "update", "replace", "delete" } } } }
+            });
+
+            var options = new ChangeStreamOptions
+            {
+                FullDocument = ChangeStreamFullDocumentOption.UpdateLookup
+            };
+
+            var cursor = await EmployCollection.WatchAsync(pipeline, options);
 
             while (await cursor.MoveNextAsync())
             {
@@ -78,20 +66,30 @@ namespace DBConnect.API
             }
         }
 
-        private static void HandleEmployeInsert(BsonDocument doc)
+        private static void HandleEmployeInsert(Employe doc)
         {
             Debug.WriteLine("Insert reçu:");
             Debug.WriteLine(doc.ToJson());
 
             EmployeCard newCard = new EmployeCard(
-                        doc["name"].ToString() ?? "-",
-                        doc["age"].ToInt32(),
-                        doc["email"].ToString() ?? "-"
+                        doc.Name ?? "-",
+                        doc.FirstName ?? "-",
+                        doc.Email ?? "-"
                         );
 
             var page = MainController.accountPage;
 
             page.EmployeListView.Children.Add(newCard);
         }
+    }
+
+    internal class CRUD
+    {
+        #region Employe
+        public static void NewEmploye(Employe e)
+        {
+            MongoDBService.EmployCollection.InsertOne(e);
+        }
+        #endregion
     }
 }

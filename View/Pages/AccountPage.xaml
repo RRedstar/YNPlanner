@@ -11,6 +11,41 @@
     mc:Ignorable="d">
 
     <Grid>
-        <StackPanel Name="EmployeListView" />
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="200" />
+        </Grid.ColumnDefinitions>
+
+        <!--  EMPLOYE LIST  -->
+        <Border Margin="20">
+            <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Hidden">
+                <WrapPanel Name="EmployeListView" ItemWidth="250" />
+            </ScrollViewer>
+        </Border>
+
+        <!--  FORMULAIRE NEW EMPLOYE  -->
+        <Border Grid.Column="1" Margin="0,20,20,20">
+            <StackPanel>
+                <Label Content="Nom" />
+                <TextBox Name="tb_Nom" />
+                <Label Content="Prénom" />
+                <TextBox Name="tb_Prenom" />
+                <Label Content="Role" />
+                <TextBox Name="tb_Role" />
+                <Label Content="Adresse" />
+                <TextBox Name="tb_Adresse" />
+                <Label Content="Email" />
+                <TextBox Name="tb_Email" />
+                <Label Content="Tel" />
+                <TextBox Name="tb_Tel" />
+                <Label Content="RIB" />
+                <TextBox Name="tb_Rib" />
+                <Border Padding="10">
+
+                    <Button Click="Enregistrer_Click" Content="Enregistrer" />
+                </Border>
+
+            </StackPanel>
+        </Border>
     </Grid>
 </Page>

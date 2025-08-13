@@ -3,47 +3,43 @@
   "WorkspaceRootPath": "E:\\Projects\\YNPlanner\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\api\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:api\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\pages\\accountpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\pages\\accountpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\cards\\employecard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\cards\\employecard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\cards\\employecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\cards\\employecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\pages\\accountpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\pages\\accountpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\cards\\employecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\cards\\employecard.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\themes\\generic.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:themes\\generic.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\cards\\employecard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\cards\\employecard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\controller\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:controller\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Redstar\\AppData\\Local\\Temp\\.vsdbgsrc\\ff53d052e8a9e49033c931f9608574e4cdfea0fa6d97852db3284d25c5215e48\\Page.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\view\\pages\\accountpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:view\\pages\\accountpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\api\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:api\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\class\\personnel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:class\\personnel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\controller\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:controller\\maincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Redstar\\AppData\\Local\\Temp\\.vsdbgsrc\\ff53d052e8a9e49033c931f9608574e4cdfea0fa6d97852db3284d25c5215e48\\Page.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|e:\\projects\\ynplanner\\resource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{71AFDF9D-D7EE-4A58-8E51-7FDBF31494A5}|DBConnect.csproj|solutionrelative:resource.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -53,106 +49,111 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "EmployeCard.xaml.cs",
               "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Cards\\EmployeCard.xaml.cs",
               "RelativeDocumentMoniker": "View\\Cards\\EmployeCard.xaml.cs",
               "ToolTip": "E:\\Projects\\YNPlanner\\View\\Cards\\EmployeCard.xaml.cs",
               "RelativeToolTip": "View\\Cards\\EmployeCard.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T19:24:49.362Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Generic.xaml",
-              "DocumentMoniker": "E:\\Projects\\YNPlanner\\Themes\\Generic.xaml",
-              "RelativeDocumentMoniker": "Themes\\Generic.xaml",
-              "ToolTip": "E:\\Projects\\YNPlanner\\Themes\\Generic.xaml",
-              "RelativeToolTip": "Themes\\Generic.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-12T19:24:19.938Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "AccountPage.xaml",
-              "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml",
-              "RelativeDocumentMoniker": "View\\Pages\\AccountPage.xaml",
-              "ToolTip": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml",
-              "RelativeToolTip": "View\\Pages\\AccountPage.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-11T17:44:59.333Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AccountPage.xaml.cs",
-              "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml.cs",
-              "RelativeDocumentMoniker": "View\\Pages\\AccountPage.xaml.cs",
-              "ToolTip": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml.cs",
-              "RelativeToolTip": "View\\Pages\\AccountPage.xaml.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAuwDUAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T19:16:21.898Z",
+              "WhenOpened": "2025-08-13T17:58:57.892Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "EmployeCard.xaml",
               "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Cards\\EmployeCard.xaml",
               "RelativeDocumentMoniker": "View\\Cards\\EmployeCard.xaml",
               "ToolTip": "E:\\Projects\\YNPlanner\\View\\Cards\\EmployeCard.xaml",
               "RelativeToolTip": "View\\Cards\\EmployeCard.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-12T19:03:19.957Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "E:\\Projects\\YNPlanner\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
-              "ToolTip": "E:\\Projects\\YNPlanner\\MainWindow.xaml.cs",
-              "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwF0AAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T17:46:04.725Z"
+              "WhenOpened": "2025-08-12T19:03:19.957Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\Projects\\YNPlanner\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\Projects\\YNPlanner\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-13T18:22:05.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountPage.xaml",
+              "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml",
+              "RelativeDocumentMoniker": "View\\Pages\\AccountPage.xaml",
+              "ToolTip": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml",
+              "RelativeToolTip": "View\\Pages\\AccountPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-11T17:44:59.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Resource.resx",
+              "DocumentMoniker": "E:\\Projects\\YNPlanner\\Resource.resx",
+              "RelativeDocumentMoniker": "Resource.resx",
+              "ToolTip": "E:\\Projects\\YNPlanner\\Resource.resx",
+              "RelativeToolTip": "Resource.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-13T17:06:39.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountPage.xaml.cs",
+              "DocumentMoniker": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Pages\\AccountPage.xaml.cs",
+              "ToolTip": "E:\\Projects\\YNPlanner\\View\\Pages\\AccountPage.xaml.cs",
+              "RelativeToolTip": "View\\Pages\\AccountPage.xaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwEQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T17:40:17.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "DBConnection.cs",
               "DocumentMoniker": "E:\\Projects\\YNPlanner\\API\\DBConnection.cs",
               "RelativeDocumentMoniker": "API\\DBConnection.cs",
               "ToolTip": "E:\\Projects\\YNPlanner\\API\\DBConnection.cs",
               "RelativeToolTip": "API\\DBConnection.cs",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAowFQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFoAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-11T17:48:03.851Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "Personnel.cs",
               "DocumentMoniker": "E:\\Projects\\YNPlanner\\Class\\Personnel.cs",
               "RelativeDocumentMoniker": "Class\\Personnel.cs",
               "ToolTip": "E:\\Projects\\YNPlanner\\Class\\Personnel.cs",
               "RelativeToolTip": "Class\\Personnel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T18:42:42.311Z"
+              "WhenOpened": "2025-08-12T18:42:42.311Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "MainController.cs",
               "DocumentMoniker": "E:\\Projects\\YNPlanner\\Controller\\MainController.cs",
               "RelativeDocumentMoniker": "Controller\\MainController.cs",
@@ -160,29 +161,19 @@
               "RelativeToolTip": "Controller\\MainController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T17:49:56.853Z"
+              "WhenOpened": "2025-08-12T17:49:56.853Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 4,
               "Title": "Page.cs",
               "DocumentMoniker": "C:\\Users\\Redstar\\AppData\\Local\\Temp\\.vsdbgsrc\\ff53d052e8a9e49033c931f9608574e4cdfea0fa6d97852db3284d25c5215e48\\Page.cs",
-              "ToolTip": "C:\\Users\\Redstar\\AppData\\Local\\Temp\\.vsdbgsrc\\ff53d052e8a9e49033c931f9608574e4cdfea0fa6d97852db3284d25c5215e48\\Page.cs [Lecture seule]",
+              "ToolTip": "C:\\Users\\Redstar\\AppData\\Local\\Temp\\.vsdbgsrc\\ff53d052e8a9e49033c931f9608574e4cdfea0fa6d97852db3284d25c5215e48\\Page.cs",
               "ViewState": "AgIAAIMCAAAAAAAAAAAUwJYCAAAsAAAAAQAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T17:53:34.726Z",
-              "EditorCaption": " [Lecture seule]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "E:\\Projects\\YNPlanner\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "E:\\Projects\\YNPlanner\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-11T17:49:17.569Z"
+              "EditorCaption": ""
             }
           ]
         }

@@ -72,3 +72,5 @@ E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Pages\PlanningPage.baml
 E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Cards\EmployeCard.g.cs
 E:\Projects\YNPlanner\obj\Debug\net8.0-windows\View\Cards\EmployeCard.baml
 E:\Projects\YNPlanner\obj\Debug\net8.0-windows\Themes\Generic.baml
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.Resource.resources
+E:\Projects\YNPlanner\obj\Debug\net8.0-windows\DBConnect.csproj.GenerateResource.cache

@@ -21,14 +21,14 @@ namespace DBConnect.View.Cards
     public partial class EmployeCard : UserControl
     {
         public string Nom { get; set; }
-        public int Age { get; set; }
+        public string Role { get; set; }
         public string Email { get; set; }
-        public EmployeCard(string nom, int age, string email)
+        public EmployeCard(string nom, string role, string email)
         {
             InitializeComponent();
             DataContext = this;
             Nom = nom;
-            Age = age;
+            Role = role;
             Email = email;
         }
     }

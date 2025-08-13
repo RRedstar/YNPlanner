@@ -8,21 +8,40 @@
     d:DesignHeight="120"
     d:DesignWidth="300"
     mc:Ignorable="d">
+
     <Border
         Margin="10,5"
         Padding="10"
-        Background="#FF232222"
-        CornerRadius="4">
-        <Border.Effect>
-            <DropShadowEffect
-                Opacity=".2"
-                ShadowDepth="3"
-                Color="AliceBlue" />
-        </Border.Effect>
+        Background="#333"
+        BorderBrush="#2e2e2e"
+        BorderThickness="1"
+        CornerRadius="4"
+        Cursor="Hand">
+
+        <Border.Style>
+            <Style TargetType="Border">
+                <Setter Property="Effect">
+                    <Setter.Value>
+                        <DropShadowEffect Opacity=".2" ShadowDepth="3" />
+                    </Setter.Value>
+                </Setter>
+
+                <!--  Effet au survol  -->
+                <Style.Triggers>
+                    <Trigger Property="IsMouseOver" Value="True">
+                        <Setter Property="Effect">
+                            <Setter.Value>
+                                <DropShadowEffect Opacity=".45" ShadowDepth="4" />
+                            </Setter.Value>
+                        </Setter>
+                    </Trigger>
+                </Style.Triggers>
+            </Style>
+        </Border.Style>
 
         <StackPanel>
             <Label Content="{Binding Nom}" FontSize="20" />
-            <Label Content="{Binding Age}" Foreground="DarkGray" />
+            <Label Content="{Binding Role}" Foreground="DarkGray" />
             <Label Content="{Binding Email}" Foreground="DarkGray" />
         </StackPanel>
     </Border>
